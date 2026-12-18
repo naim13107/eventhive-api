@@ -801,50 +801,5 @@ Status  Description
 409 Resource conflict
 500 Internal server error
 
-Unexpected server errors do not expose stack traces or raw SQL errors in API responses.
-
-⸻
-
-Deployment Information
-
-Live Backend URL
-
-[Add your deployed backend URL here]
-
-PostgreSQL Hosting
-
-[NeonDB / Supabase / Aiven – Add your database provider]
-
-GitHub Repository
-
-[Add your public GitHub repository URL here]
-
-⸻
-
-Technical Interview Video
-
-Interview Video Link:
-
-[Add your public Google Drive or YouTube video URL here]
-
-The interview video should explain the implementation of any two selected technical topics from the assignment, such as:
-
-1. JWT Authentication Flow.
-2. Role-Based Authorization (RBAC).
-
-⸻
-
-Author
-
-Project: EventHive – Event & Ticket Booking Platform
-
-Assignment: Assignment 2 – Backend Development
-
-Repository: [GitHub Repository URL]
-
-Live API: [Deployment URL]
-
-⸻
-
 EventHive is developed as an academic backend development project, focusing on modular architecture, secure authentication, relational database management, and reliable event ticket booking.
 ```
