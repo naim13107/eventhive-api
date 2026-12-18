@@ -88,7 +88,6 @@ EventHive/
 │   └── server.ts
 │
 ├── .env
-├── .env.example
 ├── .gitignore
 ├── package.json
 ├── tsconfig.json
