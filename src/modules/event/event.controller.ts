@@ -39,7 +39,7 @@ const getAllEvents = async (req: Request, res: Response , next: NextFunction) =>
 const getSingleEvent = async (req: Request, res: Response,  next: NextFunction) => {
     try {
         const result = await eventService.getSingleEvent(Number(req.params.id));
-        console.log("Event Result:", result); // Debugging line 
+        
         return sendResponse(res, {
             statusCode: 200,
             success: true,
