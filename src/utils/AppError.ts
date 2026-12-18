@@ -1,13 +1,16 @@
+type TError = {
+    field: string;
+    message: string;
+};
+
 class AppError extends Error {
-    statusCode: number;
+    public statusCode: number;
+    public errors?: TError[] | undefined;
 
-    constructor( statusCode: number , message: string) {
+    constructor(statusCode: number, message: string, errors?: TError[]) {
         super(message);
-
         this.statusCode = statusCode;
-        this.name = "AppError";
-
-        Error.captureStackTrace(this, this.constructor);
+        this.errors = errors;
     }
 }
 

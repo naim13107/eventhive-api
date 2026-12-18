@@ -1,22 +1,26 @@
 import type { Request, Response, NextFunction } from "express";
 import AppError from "../utils/AppError";
 
-const errorMiddleware = (err: Error, req: Request, res: Response, next: NextFunction) => {
-    
-    console.log("Error:", err);
-    if (err instanceof AppError) {
-        return res.status(err.statusCode).json({
-            success: false,
-            message: err.message
-        });
-    }
+const errorMiddleware = (
+    error: Error,
+    req: Request,
+    res: Response,
+    next: NextFunction
+) => {
+    console.log("Error:", error);
 
+    const statusCode = error instanceof AppError
+        ? error.statusCode
+        : 500;
 
-    console.error("Unexpected Error:", err);
+    const message = error.message || "Internal Server Error";
 
-    return res.status(500).json({
+    res.status(statusCode).json({
         success: false,
-        message: "Internal Server Error"
+        message,
+        ...(error instanceof AppError && error.errors
+            ? { errors: error.errors }
+            : {})
     });
 };
 
