@@ -10,7 +10,8 @@ REST API for community events: organizers create events, attendees book tickets 
 |---|---|
 | Live API | https://eventhive-api-drab.vercel.app/api/v1 |
 | GitHub | https://github.com/naim13107/eventhive-api |
-| Interview Video | _add your YouTube / Google Drive link here_ |
+| Interview Video |video 1 : https://drive.google.com/file/d/1YaXk59y890qyyippvsWSunEZblseffmf/view?usp=sharing 
+                   video 2 : https://drive.google.com/file/d/1lskgBkX1QJNVaculb_vbQ39Gw6vH3y0e/view?usp=sharing |
  
 ## Features
  
